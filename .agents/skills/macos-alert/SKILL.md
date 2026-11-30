@@ -1,5 +1,5 @@
 ---
-name: mrk-agent-task-completion-notification
+name: macos-alert
 description: "Present a macOS alert when an Agent task completes. Use when you want to be notified that an Agent task has completed, and you want to see a summary of what was completed."
 ---
 When you have completed a task, play a sound and present a macOS alert as the last step.
